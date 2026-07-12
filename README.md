@@ -150,6 +150,7 @@ The log file contains:
 
 ---
 
+
 ## Technologies Used
 
 * Python 3
